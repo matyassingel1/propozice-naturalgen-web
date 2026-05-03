@@ -1,0 +1,2 @@
+:HL["/propozice-naturalgen-web/_next/static/chunks/08~af-lsj2~cu.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"uExYXY5Ue4mIbH8cHx4Vc"}
